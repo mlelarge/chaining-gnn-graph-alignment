@@ -1,6 +1,7 @@
 # Chaining 2-FWL GNNs for Combinatorial Graph Alignment
 
-This repository contains the code for the paper [Chaining 2-FWL GNNs for Combinatorial Graph Alignment](https://arxiv.org/abs/2510.03086).
+This repository contains the code for the paper [Chaining 2-FWL GNNs for Combinatorial Graph Alignment](https://arxiv.org/abs/2510.03086)
+([Hugging Face paper page](https://huggingface.co/papers/2510.03086), [checkpoints](https://huggingface.co/marclelarge/chained-fgnn)).
 
 ## The combinatorial Graph Alignment Problem (GAP)
 
@@ -50,7 +51,11 @@ also works as a fallback. All inference below runs on **CPU/MPS** — no GPU req
 
 ## Quickstart — reproduce a result with no GPU
 
-Pretrained models are distributed as GitHub Releases and downloaded on demand.
+Pretrained models are distributed as GitHub Releases and downloaded on demand. They are also
+mirrored, byte-identical, on the Hugging Face Hub at
+[marclelarge/chained-fgnn](https://huggingface.co/marclelarge/chained-fgnn) (one folder per release
+tag); `hf download marclelarge/chained-fgnn --include "<tag>/*" --local-dir checkpoints` puts a chain
+where the scripts look before downloading from GitHub.
 
 ```bash
 # Synthetic (sparse Erdős–Rényi, avg degree 4):
